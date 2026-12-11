@@ -104,7 +104,6 @@ def show_provenance(credentials, hints):
 def main():
     st.set_page_config(page_title="AI-Generated Image Detection", layout="centered")
     st.title("AI-Generated Image Detection")
-    st.write("Upload an image to see how a fine-tuned CLIP vision transformer scores it.")
     upload = st.file_uploader("Choose a JPEG or PNG (up to 10 MB)", type=["jpg", "jpeg", "png"], max_upload_size=10)
     if upload is not None:
         if upload.size > MAX_UPLOAD_BYTES:
