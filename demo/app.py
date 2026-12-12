@@ -65,9 +65,9 @@ def show_provenance(credentials, hints):
     st.subheader("File information")
     st.markdown("**Content Credentials**")
     if credentials.state == "trusted":
-        st.write("Verified. The signer is trusted by this app.")
+        st.write("Verified. The signer is trusted.")
     elif credentials.state == "valid":
-        st.write("Signature verified. The signer is outside this app’s trust list.")
+        st.write("Signature verified.")
     elif credentials.state == "invalid":
         st.write("Found, but verification failed.")
     elif credentials.state == "absent":
