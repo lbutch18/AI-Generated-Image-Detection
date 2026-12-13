@@ -1,5 +1,7 @@
 # AI-Generated Image Detection demo
 
+DEMO LINK: https://aiimagedetect.streamlit.app/
+
 The demo accepts a JPEG or PNG, previews it, and displays a score from the full-shard NTIRE CLIP checkpoint (runs inference on CPU currently).
 
 From the repository root, in the existing project environment:
